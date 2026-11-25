@@ -1,0 +1,10 @@
+# Only publish the website files
+/*
+!/index.html
+!/style.css
+!/script.js
+!/images/
+!/videos/
+!/ppt/
+!/.gitignore
+!/.nojekyll

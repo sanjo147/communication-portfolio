@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjo Jose | Communication Portfolio</title>
+  <meta name="description" content="Digital communication portfolio of Sanjo Jose: profile, goals, videos, presentation and roleplay." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="top">
+    <div class="nav__progress" aria-hidden="true"></div>
+    <div class="nav__inner">
+      <a href="#home" class="nav__brand"><span class="nav__mono">SJ</span>Sanjo Jose</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__links">
+        <a href="#profile">Profile</a>
+        <a href="#intro">Intro</a>
+        <a href="#assessment">Assessment</a>
+        <a href="#apps">Apps</a>
+        <a href="#read-aloud">Read Aloud</a>
+        <a href="#production-delay">Production Delay</a>
+        <a href="#presentation">Presentation</a>
+        <a href="#roleplay">Roleplay</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HOME ============ -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Communication Skills Portfolio</p>
+          <h1>Sanjo Jose</h1>
+          <p class="hero__role">PGDM Student &middot; Muthoot Business School</p>
+          <p class="hero__lead">
+            A record of how I speak, where I am improving, and the practice behind it.
+            This portfolio brings together my self-assessment, recorded speaking tasks,
+            a presentation and a roleplay.
+          </p>
+          <div class="hero__actions">
+            <a href="#intro" class="btn btn--gold">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Watch my introduction
+            </a>
+            <a href="#profile" class="btn btn--outline-light">View profile</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__photo">
+            <img src="images/photo.jpg" alt="Portrait of Sanjo Jose" onerror="this.parentElement.classList.add('is-empty'); this.remove();" />
+            <span class="hero__initials">SJ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. COMMUNICATION PROFILE & GOALS ============ -->
+    <section class="section" id="profile">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">01</span>
+          <div>
+            <h2>My Communication Profile</h2>
+            <p class="section__sub">Where I stand today and what I am working towards.</p>
+          </div>
+        </div>
+
+        <div class="profile-grid">
+          <div class="card card--lg">
+            <h3>About my communication</h3>
+            <p>
+              I am a thoughtful communicator who prefers to speak with clarity and respect.
+              I take time to frame my ideas before I say them, and I aim to be direct about
+              my views while staying considerate of others. I am building more fluency,
+              a neutral accent and a wider vocabulary so that my words match the quality
+              of my ideas.
+            </p>
+            <dl class="facts">
+              <div><dt>Style</dt><dd>Assertive &amp; Diplomatic</dd></div>
+              <div><dt>Focus areas</dt><dd>Accent, Vocabulary, Pace, Filler words</dd></div>
+              <div><dt>Practice tools</dt><dd>Stimuler, ELSA Speak</dd></div>
+            </dl>
+          </div>
+
+          <div class="goals">
+            <h3>Goals</h3>
+            <article class="goal">
+              <div class="goal__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3"/></svg>
+              </div>
+              <div>
+                <h4>Improve my accent</h4>
+                <p>Speak with clear, neutral pronunciation that any listener can follow easily, with correct word stress and intonation.</p>
+              </div>
+            </article>
+            <article class="goal">
+              <div class="goal__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M8 7h7M8 11h5"/></svg>
+              </div>
+              <div>
+                <h4>Expand my vocabulary</h4>
+                <p>Learn and actively use precise words, so I can express ideas more accurately in academic and professional settings.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. SELF INTRODUCTION VIDEO ============ -->
+    <section class="section section--dark" id="intro">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">02</span>
+          <div>
+            <h2>Self Introduction</h2>
+            <p class="section__sub">A short video introducing who I am, my background and my aspirations.</p>
+          </div>
+        </div>
+        <div class="intro-grid">
+          <figure class="video video--portrait video--glow">
+            <video controls preload="metadata" playsinline poster="videos/intro.jpg" src="videos/intro.mp4"></video>
+            <div class="video__empty">Video file: <code>videos/intro.mp4</code></div>
+          </figure>
+          <div class="intro-notes">
+            <p class="intro-notes__label">In this video</p>
+            <ul class="intro-list">
+              <li><span>01</span><div><strong>Who I am</strong><p>My name, background and what drives me.</p></div></li>
+              <li><span>02</span><div><strong>My education</strong><p>Pursuing a PGDM at Muthoot Business School.</p></div></li>
+              <li><span>03</span><div><strong>My aspirations</strong><p>Where I want to grow, personally and professionally.</p></div></li>
+            </ul>
+            <p class="intro-notes__meta">Recorded on camera &middot; 25 seconds</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. STRENGTHS, WEAKNESSES, STYLE ============ -->
+    <section class="section" id="assessment">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">03</span>
+          <div>
+            <h2>Self Assessment</h2>
+            <p class="section__sub">An honest look at my strengths, the areas I am improving and how I communicate.</p>
+          </div>
+        </div>
+
+        <div class="sw-grid">
+          <div class="card">
+            <h3 class="tag tag--good">Strengths</h3>
+            <ul class="list">
+              <li><strong>Clear structure.</strong> I organise my thoughts before speaking, so my points are easy to follow.</li>
+              <li><strong>Respectful tone.</strong> I state my opinion confidently while respecting other viewpoints.</li>
+              <li><strong>Active listening.</strong> I listen fully before responding, which helps me answer to the point.</li>
+              <li><strong>Calm delivery.</strong> I stay composed when speaking in front of others.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 class="tag tag--work">Areas to improve</h3>
+            <ul class="list">
+              <li><strong>Use of filler words.</strong> I rely on “um”, “uh”, “like” and “actually” while I think.</li>
+              <li><strong>Slow speaking pace.</strong> I speak slower than a natural conversational pace, which can reduce energy.</li>
+              <li><strong>Accent.</strong> Some sounds and word stress are influenced by my first language.</li>
+              <li><strong>Vocabulary range.</strong> I sometimes repeat simple words instead of more precise ones.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub-title">Focus areas</h3>
+        <div class="focus-grid">
+          <div class="card focus">
+            <h4>Use of filler words</h4>
+            <div class="chips">
+              <span>um</span><span>uh</span><span>like</span><span>you know</span><span>actually</span><span>basically</span>
+            </div>
+            <p><strong>Plan:</strong> replace fillers with a short, deliberate pause; record practice sessions and count fillers per minute; prepare opening lines in advance.</p>
+          </div>
+          <div class="card focus">
+            <h4>Slow speaker</h4>
+            <div class="pace" aria-label="Speaking pace target">
+              <div class="pace__bar"><span class="pace__now" style="left:22%"></span><span class="pace__zone"></span></div>
+              <div class="pace__labels"><span>Slow</span><span>Target 130–150 wpm</span><span>Fast</span></div>
+            </div>
+            <p><strong>Plan:</strong> practise reading aloud with a timer, shadow native speakers, and gradually raise my pace while keeping clarity.</p>
+          </div>
+        </div>
+
+        <h3 class="sub-title">Communication goal</h3>
+        <blockquote class="goal-quote"><span class="goal-quote__mark" aria-hidden="true">&ldquo;</span>
+          To speak fluently and confidently at a natural pace, with clear pronunciation,
+          a rich vocabulary and minimal filler words, so that I can present ideas,
+          lead discussions and handle interviews with ease.
+        </blockquote>
+
+        <h3 class="sub-title">Communication style</h3>
+        <div class="style-grid">
+          <div class="card style">
+            <span class="style__badge">Assertive</span>
+            <p>I express my needs, opinions and boundaries clearly and honestly. I use “I” statements, maintain eye contact and stand by my point without being aggressive.</p>
+          </div>
+          <div class="card style">
+            <span class="style__badge style__badge--alt">Diplomatic</span>
+            <p>I choose my words with tact, especially in disagreements. I acknowledge the other person’s view, look for common ground and keep conversations constructive.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. APPS USED ============ -->
+    <section class="section section--tint" id="apps">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">04</span>
+          <div>
+            <h2>Apps I Use</h2>
+            <p class="section__sub">Daily practice tools that support my speaking goals.</p>
+          </div>
+        </div>
+        <div class="apps-grid">
+          <article class="card app">
+            <div class="app__logo app__logo--a">St</div>
+            <div>
+              <h3>Stimuler</h3>
+              <p class="app__tag">AI speaking coach</p>
+              <p>I use Stimuler for daily speaking practice. It gives feedback on fluency, grammar, vocabulary and pronunciation, and helps me spot filler words and pace issues in my answers.</p>
+              <ul class="ticks"><li>Fluency &amp; pace</li><li>Vocabulary building</li><li>Interview-style questions</li></ul>
+            </div>
+          </article>
+          <article class="card app">
+            <div class="app__logo app__logo--b">ES</div>
+            <div>
+              <h3>ELSA Speak</h3>
+              <p class="app__tag">Pronunciation &amp; accent trainer</p>
+              <p>I use ELSA Speak to work on my accent. It scores individual sounds, word stress and intonation, so I know exactly which sounds to correct.</p>
+              <ul class="ticks"><li>Sound-level feedback</li><li>Word stress &amp; intonation</li><li>Accent improvement</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. READ ALOUD (50 WORDS) ============ -->
+    <section class="section" id="read-aloud">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">05</span>
+          <div>
+            <h2>Word Read Aloud</h2>
+            <p class="section__sub">Reading a list of commonly mispronounced words aloud to show my pronunciation, word stress and clarity.</p>
+          </div>
+        </div>
+        <div class="read-grid">
+        <figure class="video video--portrait">
+          <video controls preload="metadata" playsinline poster="videos/read-aloud.jpg" src="videos/read-aloud.mp4"></video>
+          <div class="video__empty">Video file: <code>videos/read-aloud.mp4</code></div>
+        </figure>
+        <div class="card words-card">
+          <h3>Word list</h3>
+          <ol class="words">
+              <li>Comfortable</li>
+              <li>Vegetable</li>
+              <li>Wednesday</li>
+              <li>February</li>
+              <li>Library</li>
+              <li>Probably</li>
+              <li>Different</li>
+              <li>Interesting</li>
+              <li>Business</li>
+              <li>Colleague</li>
+              <li>Develop</li>
+              <li>Development</li>
+              <li>Determine</li>
+              <li>Opportunity</li>
+              <li>Necessary</li>
+              <li>Specific</li>
+              <li>Especially</li>
+              <li>Etcetera</li>
+              <li>Entrepreneur</li>
+              <li>Hierarchy</li>
+              <li>Pronunciation</li>
+              <li>Presentation</li>
+              <li>Analysis</li>
+              <li>Evaluate</li>
+              <li>Statistics</li>
+              <li>Strategy</li>
+              <li>Strength</li>
+              <li>Months</li>
+              <li>Asked</li>
+              <li>World</li>
+              <li>Work</li>
+              <li>Walk</li>
+              <li>Worth</li>
+              <li>Three</li>
+              <li>Thought</li>
+              <li>Though</li>
+              <li>Clothes</li>
+              <li>Measure</li>
+              <li>Vision</li>
+              <li>Usually</li>
+              <li>Issue</li>
+              <li>Genre</li>
+              <li>Receipt</li>
+              <li>Debt</li>
+              <li>Subtle</li>
+              <li>Salmon</li>
+              <li>Archive</li>
+              <li>Mischievous</li>
+              <li>Rural</li>
+          </ol>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. PRODUCTION DELAY ============ -->
+    <section class="section section--tint" id="production-delay">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">06</span>
+          <div>
+            <h2>Production Delay</h2>
+            <p class="section__sub">Two recordings where I listen, pause, and then reproduce the message for a specific audience, training memory, pronunciation and fluency.</p>
+          </div>
+        </div>
+        <div class="video-row video-row--two">
+          <figure class="video-card">
+            <div class="video video--portrait">
+              <video controls preload="metadata" playsinline poster="videos/production-delay-ceo.jpg" src="videos/production-delay-ceo.mp4"></video>
+              <div class="video__empty"><code>videos/production-delay-ceo.mp4</code></div>
+            </div>
+            <figcaption><span>Task 1</span> Speech to the CEO</figcaption>
+          </figure>
+          <figure class="video-card">
+            <div class="video video--portrait">
+              <video controls preload="metadata" playsinline poster="videos/production-delay-team.jpg" src="videos/production-delay-team.mp4"></video>
+              <div class="video__empty"><code>videos/production-delay-team.mp4</code></div>
+            </div>
+            <figcaption><span>Task 2</span> Speech to Team Members</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. PRESENTATION ============ -->
+    <section class="section" id="presentation">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">07</span>
+          <div>
+            <h2>Presentation</h2>
+            <p class="section__sub"><strong>Green Tomorrow</strong>, a five-slide environmental awareness presentation. Use the arrows, your keyboard or swipe to move between slides.</p>
+          </div>
+        </div>
+
+        <div class="deck" tabindex="0" aria-roledescription="carousel" aria-label="Green Tomorrow presentation">
+          <div class="deck__stage">
+            <div class="slide slide--image is-active" aria-label="Slide 1 of 5"><img src="ppt/slides/slide-1.png" alt="Green Tomorrow presentation, slide 1" /></div>
+            <div class="slide slide--image" aria-label="Slide 2 of 5"><img src="ppt/slides/slide-2.png" alt="Green Tomorrow presentation, slide 2" loading="lazy" /></div>
+            <div class="slide slide--image" aria-label="Slide 3 of 5"><img src="ppt/slides/slide-3.png" alt="Green Tomorrow presentation, slide 3" loading="lazy" /></div>
+            <div class="slide slide--image" aria-label="Slide 4 of 5"><img src="ppt/slides/slide-4.png" alt="Green Tomorrow presentation, slide 4" loading="lazy" /></div>
+            <div class="slide slide--image" aria-label="Slide 5 of 5"><img src="ppt/slides/slide-5.png" alt="Green Tomorrow presentation, slide 5" loading="lazy" /></div>
+          </div>
+          <div class="deck__controls">
+            <button class="deck__btn" data-dir="-1" aria-label="Previous slide">&larr;</button>
+            <div class="deck__dots" role="tablist"></div>
+            <span class="deck__count">1 / 5</span>
+            <button class="deck__btn" data-dir="1" aria-label="Next slide">&rarr;</button>
+            <button class="deck__btn deck__full" aria-label="Full screen">&#x26F6;</button>
+          </div>
+          <div class="deck__download">
+            <a class="btn btn--ghost" href="ppt/Green-Tomorrow-Presentation.pptx" download>Download PPT (.pptx)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. ROLEPLAY ============ -->
+    <section class="section section--tint" id="roleplay">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">08</span>
+          <div>
+            <h2>Roleplay</h2>
+            <p class="section__sub">A roleplay showing how I apply assertive and diplomatic communication in a real-world situation.</p>
+          </div>
+        </div>
+        <div class="video-feature video-feature--portrait">
+          <figure class="video video--portrait">
+            <!-- EDIT: add your file as videos/roleplay.mp4 -->
+            <video controls preload="metadata" src="videos/roleplay.mp4"></video>
+            <div class="video__empty">Video file: <code>videos/roleplay.mp4</code></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <h2>Let’s connect</h2>
+        <p>Thank you for viewing my communication portfolio.</p>
+        <div class="contact__links">
+          <a class="btn btn--light" href="mailto:sanjojose147@gmail.com">sanjojose147@gmail.com</a>        </div>
+        <div class="contact__social">
+          <a href="https://www.linkedin.com/in/onlinesanjo" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.32-1.95 2.69V21h-4V9.5Z"/></svg>
+            <span>linkedin.com/in/onlinesanjo</span>
+          </a>
+          <a href="https://x.com/iSanjojose" target="_blank" rel="noopener" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77L17.75 3Zm-1.08 16.2h1.7L7.4 4.72H5.58L16.67 19.2Z"/></svg>
+            <span>@iSanjojose</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Sanjo Jose &middot; Communication Portfolio</span>
+      <a href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

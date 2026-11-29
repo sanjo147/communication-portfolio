@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sanjo Jose | Communication Portfolio</title>
-  <meta name="description" content="Digital communication portfolio of Sanjo Jose: profile, goals, videos, presentation and roleplay." />
+  <title>Sanjo Jose | Digital Communication Portfolio</title>
+  <meta name="description" content="Digital communication portfolio of Sanjo Jose, PGDM student at Muthoot Business School: Language &amp; Communication Lab." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -17,44 +17,47 @@
     <div class="nav__progress" aria-hidden="true"></div>
     <div class="nav__inner">
       <a href="#home" class="nav__brand"><span class="nav__mono">SJ</span>Sanjo Jose</a>
-      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-      <nav class="nav__links">
-        <a href="#profile">Profile</a>
-        <a href="#intro">Intro</a>
-        <a href="#assessment">Assessment</a>
-        <a href="#apps">Apps</a>
-        <a href="#read-aloud">Read Aloud</a>
-        <a href="#production-delay">Production Delay</a>
-        <a href="#presentation">Presentation</a>
-        <a href="#roleplay">Roleplay</a>
+      <div class="nav__right">
+        <button class="nav__toggle" aria-label="Open sections menu" aria-expanded="false">
+          <span class="nav__toggle-text">Sections</span>
+          <span class="nav__toggle-icon"><span></span><span></span></span>
+        </button>
         <a href="#contact" class="nav__cta">Contact</a>
+      </div>
+      <nav class="nav__links" aria-label="Portfolio sections">
+          <a href="#about"><span>01</span>About Me</a>
+          <a href="#starting-point"><span>02</span>My Starting Point</a>
+          <a href="#style"><span>03</span>Communication Style</a>
+          <a href="#listening"><span>04</span>Listening & Interpersonal</a>
+          <a href="#vocabulary"><span>05</span>Vocabulary & Language</a>
+          <a href="#pronunciation"><span>06</span>Pronunciation & Speaking</a>
+          <a href="#presentation"><span>07</span>Presentation Skills</a>
+          <a href="#storytelling"><span>08</span>Storytelling & Persuasion</a>
+          <a href="#digital-ai"><span>09</span>Digital & AI Communication</a>
+          <a href="#group-project"><span>10</span>Group Project</a>
+          <a href="#progress"><span>11</span>My Progress</a>
+          <a href="#reflection"><span>12</span>Reflection & Action Plan</a>
       </nav>
     </div>
   </header>
 
   <main>
 
-    <!-- ============ 1. HOME ============ -->
+    <!-- ============ HERO ============ -->
     <section class="hero" id="home">
       <div class="hero__bg" aria-hidden="true"></div>
       <div class="container hero__grid">
         <div class="hero__text">
-          <p class="eyebrow"><span class="eyebrow__dot"></span>Communication Skills Portfolio</p>
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Language &amp; Communication Lab &middot; Digital Portfolio</p>
           <h1>Sanjo Jose</h1>
           <p class="hero__role">PGDM Student &middot; Muthoot Business School</p>
           <p class="hero__lead">
-            A record of how I speak, where I am improving, and the practice behind it.
-            This portfolio brings together my self-assessment, recorded speaking tasks,
-            a presentation and a roleplay.
+            A record of how I speak, where I started, and how my communication has grown,
+            through recorded tasks, presentations, group work and honest reflection.
           </p>
           <div class="hero__actions">
-            <a href="#intro" class="btn btn--gold">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              Watch my introduction
-            </a>
-            <a href="#profile" class="btn btn--outline-light">View profile</a>
+            <a href="#about" class="btn btn--gold">Explore my portfolio</a>
+            <a href="#progress" class="btn btn--outline-light">See my progress</a>
           </div>
         </div>
         <div class="hero__visual">
@@ -66,344 +69,742 @@
       </div>
     </section>
 
-    <!-- ============ 2. COMMUNICATION PROFILE & GOALS ============ -->
-    <section class="section" id="profile">
+    <!-- ============ CONTENTS ============ -->
+    <section class="contents">
+      <div class="container">
+        <p class="contents__label">Portfolio contents</p>
+        <ol class="contents__grid">
+          <li><a href="#about"><span>01</span>About Me</a></li>
+          <li><a href="#starting-point"><span>02</span>My Starting Point</a></li>
+          <li><a href="#style"><span>03</span>Communication Style</a></li>
+          <li><a href="#listening"><span>04</span>Listening & Interpersonal</a></li>
+          <li><a href="#vocabulary"><span>05</span>Vocabulary & Language</a></li>
+          <li><a href="#pronunciation"><span>06</span>Pronunciation & Speaking</a></li>
+          <li><a href="#presentation"><span>07</span>Presentation Skills</a></li>
+          <li><a href="#storytelling"><span>08</span>Storytelling & Persuasion</a></li>
+          <li><a href="#digital-ai"><span>09</span>Digital & AI Communication</a></li>
+          <li><a href="#group-project"><span>10</span>Group Project</a></li>
+          <li><a href="#progress"><span>11</span>My Progress</a></li>
+          <li><a href="#reflection"><span>12</span>Reflection & Action Plan</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 1. ABOUT ME ============ -->
+    <section class="section" id="about">
       <div class="container">
         <div class="section__head">
           <span class="section__num">01</span>
           <div>
-            <h2>My Communication Profile</h2>
-            <p class="section__sub">Where I stand today and what I am working towards.</p>
+            <p class="section__kicker">Section 1</p>
+            <h2>About Me</h2>
+            <p class="section__sub">Who I am, what I am studying, and a short profile of how I communicate.</p>
           </div>
         </div>
-
         <div class="profile-grid">
           <div class="card card--lg">
-            <h3>About my communication</h3>
+            <h3>Introducing myself</h3>
             <p>
-              I am a thoughtful communicator who prefers to speak with clarity and respect.
-              I take time to frame my ideas before I say them, and I aim to be direct about
-              my views while staying considerate of others. I am building more fluency,
-              a neutral accent and a wider vocabulary so that my words match the quality
-              of my ideas.
+              I am Sanjo Jose, a PGDM student at Muthoot Business School. I am a thoughtful communicator
+              who prefers to speak with clarity and respect. I take time to frame my ideas before I say them,
+              and I aim to be direct about my views while staying considerate of others.
             </p>
+            <div class="todo"><span class="todo__tag">To add</span><p>Your career interests (for example: marketing, finance, HR, consulting, operations) and one line on why.</p></div>
             <dl class="facts">
-              <div><dt>Style</dt><dd>Assertive &amp; Diplomatic</dd></div>
-              <div><dt>Focus areas</dt><dd>Accent, Vocabulary, Pace, Filler words</dd></div>
+              <div><dt>Programme</dt><dd>PGDM, Muthoot Business School</dd></div>
+              <div><dt>Career interests</dt><dd data-todo>To add</dd></div>
+              <div><dt>Communication style</dt><dd>Assertive &amp; Diplomatic</dd></div>
               <div><dt>Practice tools</dt><dd>Stimuler, ELSA Speak</dd></div>
             </dl>
           </div>
-
           <div class="goals">
-            <h3>Goals</h3>
+            <h3>Communication profile &amp; goals</h3>
             <article class="goal">
-              <div class="goal__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3"/></svg>
-              </div>
-              <div>
-                <h4>Improve my accent</h4>
-                <p>Speak with clear, neutral pronunciation that any listener can follow easily, with correct word stress and intonation.</p>
-              </div>
+              <div class="goal__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3"/></svg></div>
+              <div><h4>Improve my accent</h4><p>Speak with clear, neutral pronunciation that any listener can follow easily, with correct word stress and intonation.</p></div>
             </article>
             <article class="goal">
-              <div class="goal__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M8 7h7M8 11h5"/></svg>
-              </div>
-              <div>
-                <h4>Expand my vocabulary</h4>
-                <p>Learn and actively use precise words, so I can express ideas more accurately in academic and professional settings.</p>
-              </div>
+              <div class="goal__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M8 7h7M8 11h5"/></svg></div>
+              <div><h4>Expand my vocabulary</h4><p>Learn and actively use precise words, so I can express ideas more accurately in academic and professional settings.</p></div>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 3. SELF INTRODUCTION VIDEO ============ -->
-    <section class="section section--dark" id="intro">
+    <!-- ============ 2. MY STARTING POINT ============ -->
+    <section class="section section--tint" id="starting-point">
       <div class="container">
         <div class="section__head">
           <span class="section__num">02</span>
           <div>
-            <h2>Self Introduction</h2>
-            <p class="section__sub">A short video introducing who I am, my background and my aspirations.</p>
+            <p class="section__kicker">Section 2</p>
+            <h2>My Starting Point</h2>
+            <p class="section__sub">My baseline at the start of the course: how I saw myself, how I scored, and my first recordings.</p>
           </div>
         </div>
-        <div class="intro-grid">
-          <figure class="video video--portrait video--glow">
-            <video controls preload="metadata" playsinline poster="videos/intro.jpg" src="videos/intro.mp4"></video>
-            <div class="video__empty">Video file: <code>videos/intro.mp4</code></div>
-          </figure>
-          <div class="intro-notes">
-            <p class="intro-notes__label">In this video</p>
-            <ul class="intro-list">
-              <li><span>01</span><div><strong>Who I am</strong><p>My name, background and what drives me.</p></div></li>
-              <li><span>02</span><div><strong>My education</strong><p>Pursuing a PGDM at Muthoot Business School.</p></div></li>
-              <li><span>03</span><div><strong>My aspirations</strong><p>Where I want to grow, personally and professionally.</p></div></li>
-            </ul>
-            <p class="intro-notes__meta">Recorded on camera &middot; 25 seconds</p>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">2.1</span><div><h3>Communication self-perception</h3><p class="block__note">How I rated myself before the course began.</p></div></div>
+          <div class="q-grid">
+<div class="q-card"><p class="q-card__q">How confident am I speaking English?</p><p class="q-card__a" data-todo>Answer to add</p></div>
+<div class="q-card"><p class="q-card__q">How comfortable am I speaking before a group?</p><p class="q-card__a" data-todo>Answer to add</p></div>
+<div class="q-card"><p class="q-card__q">How good am I at listening?</p><p class="q-card__a" data-todo>Answer to add</p></div>
+<div class="q-card"><p class="q-card__q">How large is my active vocabulary?</p><p class="q-card__a" data-todo>Answer to add</p></div>
+<div class="q-card"><p class="q-card__q">How confident am I in presentations?</p><p class="q-card__a" data-todo>Answer to add</p></div>
+<div class="q-card"><p class="q-card__q">What communication situation makes me uncomfortable?</p><p class="q-card__a" data-todo>Answer to add</p></div>
           </div>
+        </div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">2.2</span><div><h3>Baseline rubric</h3><p class="block__note">Self-rating on ten dimensions, from 1 (needs work) to 5 (strong).</p></div></div>
+          <div class="card rubric-card">
+            <table class="rubric">
+              <thead><tr><th>Dimension</th><th>Score (1–5)</th><th></th></tr></thead>
+              <tbody>
+<tr><th scope="row">Clarity</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Fluency</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Vocabulary</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Grammar</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Pronunciation</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Voice modulation</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Non-verbal communication</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Confidence</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Organisation of ideas</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+<tr><th scope="row">Listening / response</th><td><div class="score" data-score=""><i></i><i></i><i></i><i></i><i></i></div></td><td class="score__num">–</td></tr>
+              </tbody>
+            </table>
+            <div class="todo"><span class="todo__tag">To add</span><p>Your score from 1 to 5 for each of the ten dimensions.</p></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">2.3</span><div><h3>Individual diagnostic</h3><p class="block__note">Two dated videos: a 30-second self-introduction and a 30-second business read-aloud.</p></div></div>
+          <div class="diag-grid">
+            <figure class="video-card">
+              <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline poster="videos/intro.jpg" src="videos/intro.mp4"></video>
+              <div class="video__empty">Video to add<code>videos/intro.mp4</code></div>
+            </figure>
+              <figcaption><span>Video 1</span> Self-introduction <span class="date-chip">Recorded 24 Sep 2026</span></figcaption>
+            </figure>
+            <figure class="video-card">
+              <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline src="videos/business-read-aloud.mp4"></video>
+              <div class="video__empty">Business read-aloud video to add<code>videos/business-read-aloud.mp4</code></div>
+            </figure>
+              <figcaption><span>Video 2</span> Business read-aloud <span class="date-chip date-chip--todo">Recording date to add</span></figcaption>
+            </figure>
+            <div class="card passage">
+              <p class="passage__label">Read-aloud passage</p>
+              <p class="passage__text">Effective communication is essential for success in today’s workplace. A good professional does more than simply share information; they listen carefully, understand different perspectives, and communicate with clarity and confidence. Whether addressing a client, leading a team, or presenting a new idea, the ability to organise thoughts and deliver a message effectively can influence decisions and build trust. In a rapidly changing business environment, strong communication skills help professionals collaborate, solve problems, manage difficult conversations, and create meaningful relationships.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">2.4</span><div><h3>Debrief</h3><p class="block__note">One strength, one weakness, and one goal with the strategy and tools to reach it.</p></div></div>
+          <div class="debrief">
+            <div class="card debrief__item"><span class="tag tag--good">Strength</span><h4>Clear structure</h4><p>I organise my thoughts before speaking, so my points are easy to follow.</p></div>
+            <div class="card debrief__item"><span class="tag tag--work">Weakness</span><h4>Filler words &amp; slow pace</h4><p>I rely on “um”, “uh” and “like” while I think, and I speak slower than a natural conversational pace.</p></div>
+            <div class="card debrief__item debrief__item--goal"><span class="tag tag--gold">Goal</span><h4>Speak fluently at a natural pace</h4><p><strong>Strategy:</strong> replace fillers with deliberate pauses, read aloud with a timer, and record and review my practice.<br /><strong>Tools:</strong> Stimuler for fluency, ELSA Speak for pronunciation.</p></div>
+          </div>
+          <div class="focus-grid">
+            <div class="card focus">
+              <h4>Use of filler words</h4>
+              <div class="chips"><span>um</span><span>uh</span><span>like</span><span>you know</span><span>actually</span><span>basically</span></div>
+              <p><strong>Plan:</strong> replace fillers with a short, deliberate pause; record practice sessions and count fillers per minute; prepare opening lines in advance.</p>
+            </div>
+            <div class="card focus">
+              <h4>Slow speaker</h4>
+              <div class="pace" aria-label="Speaking pace target">
+                <div class="pace__bar"><span class="pace__now" style="left:22%"></span><span class="pace__zone"></span></div>
+                <div class="pace__labels"><span>Slow</span><span>Target 130–150 wpm</span><span>Fast</span></div>
+              </div>
+              <p><strong>Plan:</strong> practise reading aloud with a timer, shadow native speakers, and gradually raise my pace while keeping clarity.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">2.5</span><div><h3>Working with the pronunciation app</h3><p class="block__note">The apps I used and how they assessed my progress, before and after.</p></div></div>
+          <div class="apps-grid">
+            <article class="card app">
+              <div class="app__logo app__logo--b">ES</div>
+              <div class="app__body">
+                <h3>ELSA Speak</h3>
+                <p class="app__tag">Pronunciation &amp; accent trainer</p>
+                <p>Scores individual sounds, word stress and intonation, so I know exactly which sounds to correct.</p>
+                <div class="ba"><div class="ba__col"><span>Before</span><b data-todo>Score to add</b></div><div class="ba__arrow" aria-hidden="true">&rarr;</div><div class="ba__col ba__col--after"><span>After</span><b data-todo>Score to add</b></div></div>
+              </div>
+            </article>
+            <article class="card app">
+              <div class="app__logo app__logo--a">St</div>
+              <div class="app__body">
+                <h3>Stimuler</h3>
+                <p class="app__tag">AI speaking coach</p>
+                <p>Daily speaking practice with feedback on fluency, grammar, vocabulary, pronunciation, filler words and pace.</p>
+                <div class="ba"><div class="ba__col"><span>Before</span><b data-todo>Score to add</b></div><div class="ba__arrow" aria-hidden="true">&rarr;</div><div class="ba__col ba__col--after"><span>After</span><b data-todo>Score to add</b></div></div>
+              </div>
+            </article>
+          </div>
+          <div class="todo"><span class="todo__tag">To add</span><p>Your before and after scores from ELSA Speak and Stimuler. Screenshots from each app work best.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 4. STRENGTHS, WEAKNESSES, STYLE ============ -->
-    <section class="section" id="assessment">
+    <!-- ============ 3. COMMUNICATION STYLE ============ -->
+    <section class="section" id="style">
       <div class="container">
         <div class="section__head">
           <span class="section__num">03</span>
           <div>
-            <h2>Self Assessment</h2>
-            <p class="section__sub">An honest look at my strengths, the areas I am improving and how I communicate.</p>
+            <p class="section__kicker">Section 3</p>
+            <h2>Communication Style</h2>
+            <p class="section__sub">My communication style, my strengths and weaknesses, and how I adapt my message to different audiences.</p>
           </div>
         </div>
 
-        <div class="sw-grid">
-          <div class="card">
-            <h3 class="tag tag--good">Strengths</h3>
-            <ul class="list">
-              <li><strong>Clear structure.</strong> I organise my thoughts before speaking, so my points are easy to follow.</li>
-              <li><strong>Respectful tone.</strong> I state my opinion confidently while respecting other viewpoints.</li>
-              <li><strong>Active listening.</strong> I listen fully before responding, which helps me answer to the point.</li>
-              <li><strong>Calm delivery.</strong> I stay composed when speaking in front of others.</li>
-            </ul>
+        <div class="block">
+          <div class="block__head"><span class="block__code">3.1</span><div><h3>My communication style</h3></div></div>
+          <div class="spectrum" role="list">
+            <span role="listitem">Passive</span><span role="listitem">Aggressive</span><span role="listitem">Passive-aggressive</span>
+            <span role="listitem" class="is-mine">Assertive</span><span role="listitem" class="is-mine">Diplomatic</span>
           </div>
-          <div class="card">
-            <h3 class="tag tag--work">Areas to improve</h3>
-            <ul class="list">
-              <li><strong>Use of filler words.</strong> I rely on “um”, “uh”, “like” and “actually” while I think.</li>
-              <li><strong>Slow speaking pace.</strong> I speak slower than a natural conversational pace, which can reduce energy.</li>
-              <li><strong>Accent.</strong> Some sounds and word stress are influenced by my first language.</li>
-              <li><strong>Vocabulary range.</strong> I sometimes repeat simple words instead of more precise ones.</li>
-            </ul>
-          </div>
-        </div>
-
-        <h3 class="sub-title">Focus areas</h3>
-        <div class="focus-grid">
-          <div class="card focus">
-            <h4>Use of filler words</h4>
-            <div class="chips">
-              <span>um</span><span>uh</span><span>like</span><span>you know</span><span>actually</span><span>basically</span>
+          <div class="style-grid">
+            <div class="card style">
+              <span class="style__badge">Assertive</span>
+              <p>I express my needs, opinions and boundaries clearly and honestly. I use “I” statements, maintain eye contact and stand by my point without being aggressive.</p>
             </div>
-            <p><strong>Plan:</strong> replace fillers with a short, deliberate pause; record practice sessions and count fillers per minute; prepare opening lines in advance.</p>
-          </div>
-          <div class="card focus">
-            <h4>Slow speaker</h4>
-            <div class="pace" aria-label="Speaking pace target">
-              <div class="pace__bar"><span class="pace__now" style="left:22%"></span><span class="pace__zone"></span></div>
-              <div class="pace__labels"><span>Slow</span><span>Target 130–150 wpm</span><span>Fast</span></div>
+            <div class="card style">
+              <span class="style__badge style__badge--alt">Diplomatic</span>
+              <p>I choose my words with tact, especially in disagreements. I acknowledge the other person’s view, look for common ground and keep conversations constructive.</p>
             </div>
-            <p><strong>Plan:</strong> practise reading aloud with a timer, shadow native speakers, and gradually raise my pace while keeping clarity.</p>
+          </div>
+          <div class="card steps">
+            <h4>How I will strengthen my style</h4>
+            <ol>
+              <li>Speak up earlier in group discussions instead of waiting to be asked.</li>
+              <li>State my point first, then the reasoning, to stay direct and clear.</li>
+              <li>In disagreements, acknowledge the other view before presenting mine.</li>
+            </ol>
           </div>
         </div>
 
-        <h3 class="sub-title">Communication goal</h3>
-        <blockquote class="goal-quote"><span class="goal-quote__mark" aria-hidden="true">&ldquo;</span>
-          To speak fluently and confidently at a natural pace, with clear pronunciation,
-          a rich vocabulary and minimal filler words, so that I can present ideas,
-          lead discussions and handle interviews with ease.
-        </blockquote>
-
-        <h3 class="sub-title">Communication style</h3>
-        <div class="style-grid">
-          <div class="card style">
-            <span class="style__badge">Assertive</span>
-            <p>I express my needs, opinions and boundaries clearly and honestly. I use “I” statements, maintain eye contact and stand by my point without being aggressive.</p>
+        <div class="block">
+          <div class="block__head"><span class="block__code">3.2</span><div><h3>Strengths &amp; areas to improve</h3></div></div>
+          <div class="sw-grid">
+            <div class="card">
+              <h3 class="tag tag--good">Strengths</h3>
+              <ul class="list">
+                <li><strong>Clear structure.</strong> I organise my thoughts before speaking, so my points are easy to follow.</li>
+                <li><strong>Respectful tone.</strong> I state my opinion confidently while respecting other viewpoints.</li>
+                <li><strong>Active listening.</strong> I listen fully before responding, which helps me answer to the point.</li>
+                <li><strong>Calm delivery.</strong> I stay composed when speaking in front of others.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3 class="tag tag--work">Areas to improve</h3>
+              <ul class="list">
+                <li><strong>Use of filler words.</strong> I rely on “um”, “uh”, “like” and “actually” while I think.</li>
+                <li><strong>Slow speaking pace.</strong> I speak slower than a natural conversational pace, which can reduce energy.</li>
+                <li><strong>Accent.</strong> Some sounds and word stress are influenced by my first language.</li>
+                <li><strong>Vocabulary range.</strong> I sometimes repeat simple words instead of more precise ones.</li>
+              </ul>
+            </div>
           </div>
-          <div class="card style">
-            <span class="style__badge style__badge--alt">Diplomatic</span>
-            <p>I choose my words with tact, especially in disagreements. I acknowledge the other person’s view, look for common ground and keep conversations constructive.</p>
+        </div>
+
+        <div class="block" id="production-delay">
+          <div class="block__head"><span class="block__code">3.3</span><div><h3>Audience analysis: Production Delay</h3><p class="block__note">Two dated videos of under 60 seconds each, addressing the same problem for two different audiences.</p></div></div>
+          <div class="scenario">
+            <p class="scenario__label">The scenario</p>
+            <p>A machinery breakdown in the plant caused production delays, so orders could not be delivered on time. Consignments that should have been shipped had to be sent by air, raising costs. As Head of the Plant, I address my team, and then present the matter to the CEO with the COO present.</p>
+          </div>
+          <div class="video-row video-row--two">
+            <figure class="video-card">
+              <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline poster="videos/production-delay-team.jpg" src="videos/production-delay-team.mp4"></video>
+              <div class="video__empty">Video to add<code>videos/production-delay-team.mp4</code></div>
+            </figure>
+              <figcaption><span>Audience 1</span> Addressing my team <span class="date-chip">Recorded 8 Oct 2026</span></figcaption>
+            </figure>
+            <figure class="video-card">
+              <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline poster="videos/production-delay-ceo.jpg" src="videos/production-delay-ceo.mp4"></video>
+              <div class="video__empty">Video to add<code>videos/production-delay-ceo.mp4</code></div>
+            </figure>
+              <figcaption><span>Audience 2</span> Presenting to the CEO &amp; COO <span class="date-chip">Recorded 8 Oct 2026</span></figcaption>
+            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 5. APPS USED ============ -->
-    <section class="section section--tint" id="apps">
+    <!-- ============ 4. LISTENING & INTERPERSONAL ============ -->
+    <section class="section section--tint" id="listening">
       <div class="container">
         <div class="section__head">
           <span class="section__num">04</span>
           <div>
-            <h2>Apps I Use</h2>
-            <p class="section__sub">Daily practice tools that support my speaking goals.</p>
+            <p class="section__kicker">Section 4</p>
+            <h2>Listening &amp; Interpersonal Communication</h2>
+            <p class="section__sub">Active listening, reproducing what I heard, and working with others in a group role play.</p>
           </div>
         </div>
-        <div class="apps-grid">
-          <article class="card app">
-            <div class="app__logo app__logo--a">St</div>
-            <div>
-              <h3>Stimuler</h3>
-              <p class="app__tag">AI speaking coach</p>
-              <p>I use Stimuler for daily speaking practice. It gives feedback on fluency, grammar, vocabulary and pronunciation, and helps me spot filler words and pace issues in my answers.</p>
-              <ul class="ticks"><li>Fluency &amp; pace</li><li>Vocabulary building</li><li>Interview-style questions</li></ul>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">4.1</span><div><h3>Listen for the message</h3></div></div>
+          <div class="three-col">
+            <div class="card mini"><span class="mini__q">What was said?</span><p data-todo>Note to add</p></div>
+            <div class="card mini"><span class="mini__q">What was implied?</span><p data-todo>Note to add</p></div>
+            <div class="card mini"><span class="mini__q">What was the speaker trying to achieve?</span><p data-todo>Note to add</p></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">4.2</span><div><h3>The 90-second story</h3><p class="block__note">Student A speaks for 90 seconds without interruption; Student B then reproduces the story in 30 seconds.</p></div></div>
+          <div class="card">
+            <div class="todo"><span class="todo__tag">To add</span><p>What you did in this session: your role (speaker or listener), what the story was about, and how well it was reproduced.</p></div>
+          </div>
+        </div>
+
+        <div class="block" id="roleplay">
+          <div class="block__head"><span class="block__code">4.3</span><div><h3>Group role play: The ₹10 Lakh Decision</h3><p class="block__note">Meetings, collaboration, conflict and negotiation.</p></div></div>
+          <div class="roleplay-grid">
+            <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline src="videos/roleplay.mp4"></video>
+              <div class="video__empty">Group role play video to add<code>videos/roleplay.mp4</code></div>
+            </figure>
+            <div class="card">
+              <h4>What was observed</h4>
+              <ul class="ticks ticks--col"><li>Listening</li><li>Participation</li><li>Persuasion</li><li>Leadership</li><li>Collaboration</li><li>Conflict management</li></ul>
+              <div class="todo"><span class="todo__tag">To add</span><p>Your role in the role play and a short reflection on how you handled listening, persuasion and conflict.</p></div>
             </div>
-          </article>
-          <article class="card app">
-            <div class="app__logo app__logo--b">ES</div>
-            <div>
-              <h3>ELSA Speak</h3>
-              <p class="app__tag">Pronunciation &amp; accent trainer</p>
-              <p>I use ELSA Speak to work on my accent. It scores individual sounds, word stress and intonation, so I know exactly which sounds to correct.</p>
-              <ul class="ticks"><li>Sound-level feedback</li><li>Word stress &amp; intonation</li><li>Accent improvement</li></ul>
-            </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 6. READ ALOUD (50 WORDS) ============ -->
-    <section class="section" id="read-aloud">
+    <!-- ============ 5. VOCABULARY ============ -->
+    <section class="section" id="vocabulary">
       <div class="container">
         <div class="section__head">
           <span class="section__num">05</span>
           <div>
-            <h2>Word Read Aloud</h2>
-            <p class="section__sub">Reading a list of commonly mispronounced words aloud to show my pronunciation, word stress and clarity.</p>
+            <p class="section__kicker">Section 5</p>
+            <h2>Vocabulary &amp; Language Development</h2>
+            <p class="section__sub">Ten business words, and a two-minute monologue using all of them naturally.</p>
           </div>
         </div>
-        <div class="read-grid">
-        <figure class="video video--portrait">
-          <video controls preload="metadata" playsinline poster="videos/read-aloud.jpg" src="videos/read-aloud.mp4"></video>
-          <div class="video__empty">Video file: <code>videos/read-aloud.mp4</code></div>
-        </figure>
-        <div class="card words-card">
-          <h3>Word list</h3>
-          <ol class="words">
-              <li>Comfortable</li>
-              <li>Vegetable</li>
-              <li>Wednesday</li>
-              <li>February</li>
-              <li>Library</li>
-              <li>Probably</li>
-              <li>Different</li>
-              <li>Interesting</li>
-              <li>Business</li>
-              <li>Colleague</li>
-              <li>Develop</li>
-              <li>Development</li>
-              <li>Determine</li>
-              <li>Opportunity</li>
-              <li>Necessary</li>
-              <li>Specific</li>
-              <li>Especially</li>
-              <li>Etcetera</li>
-              <li>Entrepreneur</li>
-              <li>Hierarchy</li>
-              <li>Pronunciation</li>
-              <li>Presentation</li>
-              <li>Analysis</li>
-              <li>Evaluate</li>
-              <li>Statistics</li>
-              <li>Strategy</li>
-              <li>Strength</li>
-              <li>Months</li>
-              <li>Asked</li>
-              <li>World</li>
-              <li>Work</li>
-              <li>Walk</li>
-              <li>Worth</li>
-              <li>Three</li>
-              <li>Thought</li>
-              <li>Though</li>
-              <li>Clothes</li>
-              <li>Measure</li>
-              <li>Vision</li>
-              <li>Usually</li>
-              <li>Issue</li>
-              <li>Genre</li>
-              <li>Receipt</li>
-              <li>Debt</li>
-              <li>Subtle</li>
-              <li>Salmon</li>
-              <li>Archive</li>
-              <li>Mischievous</li>
-              <li>Rural</li>
-          </ol>
+        <div class="block">
+          <div class="block__head"><span class="block__code">5.1</span><div><h3>Vocabulary challenge: ten words</h3></div></div>
+          <div class="vocab-grid">
+<div class="vocab"><span class="vocab__n">01</span><strong>Leverage</strong><p>Use something to gain an advantage</p></div>
+<div class="vocab"><span class="vocab__n">02</span><strong>Stakeholder</strong><p>A person or group affected by or interested in a business decision</p></div>
+<div class="vocab"><span class="vocab__n">03</span><strong>Viable</strong><p>Capable of succeeding or working effectively</p></div>
+<div class="vocab"><span class="vocab__n">04</span><strong>Benchmark</strong><p>A standard used for comparison</p></div>
+<div class="vocab"><span class="vocab__n">05</span><strong>Streamline</strong><p>Make a process simpler and more efficient</p></div>
+<div class="vocab"><span class="vocab__n">06</span><strong>Revenue</strong><p>Income generated by a business</p></div>
+<div class="vocab"><span class="vocab__n">07</span><strong>Prioritize</strong><p>Decide what is most important and deal with it first</p></div>
+<div class="vocab"><span class="vocab__n">08</span><strong>Scalable</strong><p>Capable of growing without a proportionate increase in cost or complexity</p></div>
+<div class="vocab"><span class="vocab__n">09</span><strong>Negotiate</strong><p>Discuss to reach an agreement</p></div>
+<div class="vocab"><span class="vocab__n">10</span><strong>Deliverable</strong><p>A specific output or result that must be completed or provided</p></div>
+          </div>
         </div>
+        <div class="block">
+          <div class="block__head"><span class="block__code">5.2</span><div><h3>Two-minute monologue</h3><p class="block__note">A dated video using all ten words naturally.</p></div></div>
+          <div class="video-feature video-feature--portrait">
+            <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline src="videos/vocabulary-monologue.mp4"></video>
+              <div class="video__empty">Vocabulary monologue video to add<code>videos/vocabulary-monologue.mp4</code></div>
+            </figure>
+            <p class="video-date"><span class="date-chip date-chip--todo">Recording date to add</span></p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 7. PRODUCTION DELAY ============ -->
-    <section class="section section--tint" id="production-delay">
+    <!-- ============ 6. PRONUNCIATION & SPEAKING ============ -->
+    <section class="section section--dark" id="pronunciation">
       <div class="container">
         <div class="section__head">
           <span class="section__num">06</span>
           <div>
-            <h2>Production Delay</h2>
-            <p class="section__sub">Two recordings where I listen, pause, and then reproduce the message for a specific audience, training memory, pronunciation and fluency.</p>
+            <p class="section__kicker">Section 6</p>
+            <h2>Pronunciation &amp; Speaking</h2>
+            <p class="section__sub">Pronunciation practice, fluency without fillers, and speaking with confidence.</p>
           </div>
         </div>
-        <div class="video-row video-row--two">
-          <figure class="video-card">
-            <div class="video video--portrait">
-              <video controls preload="metadata" playsinline poster="videos/production-delay-ceo.jpg" src="videos/production-delay-ceo.mp4"></video>
-              <div class="video__empty"><code>videos/production-delay-ceo.mp4</code></div>
+
+        <div class="block" id="read-aloud">
+          <div class="block__head"><span class="block__code">6.1</span><div><h3>Word read-aloud</h3><p class="block__note">A dated video reading aloud commonly mispronounced words, with the pronunciation and focus for each.</p></div></div>
+          <div class="pron-grid">
+            <div class="pron-grid__video">
+              <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline poster="videos/read-aloud.jpg" src="videos/read-aloud.mp4"></video>
+              <div class="video__empty">Video to add<code>videos/read-aloud.mp4</code></div>
+            </figure>
+              <p class="video-date"><span class="date-chip date-chip--todo">Recording date to add</span></p>
             </div>
-            <figcaption><span>Task 1</span> Speech to the CEO</figcaption>
-          </figure>
-          <figure class="video-card">
-            <div class="video video--portrait">
-              <video controls preload="metadata" playsinline poster="videos/production-delay-team.jpg" src="videos/production-delay-team.mp4"></video>
-              <div class="video__empty"><code>videos/production-delay-team.mp4</code></div>
-            </div>
-            <figcaption><span>Task 2</span> Speech to Team Members</figcaption>
-          </figure>
+            <ol class="words">
+<li><strong>Comfortable</strong><span class="word__ph">KUMF-tuh-buhl</span><span class="word__tip">Avoid pronouncing every written syllable</span></li>
+<li><strong>Vegetable</strong><span class="word__ph">VEJ-tuh-buhl</span><span class="word__tip">Unstressed middle syllable</span></li>
+<li><strong>Wednesday</strong><span class="word__ph">WENZ-day</span><span class="word__tip">Silent d</span></li>
+<li><strong>February</strong><span class="word__ph">FEB-roo-uh-ree</span><span class="word__tip">Syllable sequence, smooth articulation</span></li>
+<li><strong>Library</strong><span class="word__ph">LYE-bruh-ree</span><span class="word__tip">Avoid adding an extra syllable</span></li>
+<li><strong>Probably</strong><span class="word__ph">PROB-uh-blee</span><span class="word__tip">Natural syllable reduction</span></li>
+<li><strong>Different</strong><span class="word__ph">DIF-ruh-nt</span><span class="word__tip">Vowel and syllable clarity</span></li>
+<li><strong>Interesting</strong><span class="word__ph">IN-truh-sting</span><span class="word__tip">Natural stress and reduction</span></li>
+<li><strong>Business</strong><span class="word__ph">BIZ-nis</span><span class="word__tip">Silent u</span></li>
+<li><strong>Colleague</strong><span class="word__ph">KOL-eeg</span><span class="word__tip">Final vowel sound</span></li>
+<li><strong>Develop</strong><span class="word__ph">dih-VEL-up</span><span class="word__tip">Correct word stress</span></li>
+<li><strong>Development</strong><span class="word__ph">dih-VEL-up-muhnt</span><span class="word__tip">Stress pattern</span></li>
+<li><strong>Determine</strong><span class="word__ph">dih-TUR-min</span><span class="word__tip">Stress on the second syllable</span></li>
+<li><strong>Opportunity</strong><span class="word__ph">op-uh-TOO-nuh-tee</span><span class="word__tip">Stress and syllable sequence</span></li>
+<li><strong>Necessary</strong><span class="word__ph">NES-uh-suh-ree</span><span class="word__tip">Vowel sequence</span></li>
+<li><strong>Specific</strong><span class="word__ph">spuh-SIF-ik</span><span class="word__tip">Consonant cluster and stress</span></li>
+<li><strong>Especially</strong><span class="word__ph">ih-SPESH-uh-lee</span><span class="word__tip">Avoid adding a syllable</span></li>
+<li><strong>Etcetera</strong><span class="word__ph">et-SET-er-uh</span><span class="word__tip">Stress placement</span></li>
+<li><strong>Entrepreneur</strong><span class="word__ph">on-truh-pruh-NUR</span><span class="word__tip">Stress and final syllable</span></li>
+<li><strong>Hierarchy</strong><span class="word__ph">HYE-uh-rahr-kee</span><span class="word__tip">Syllable sequence</span></li>
+<li><strong>Pronunciation</strong><span class="word__ph">pruh-nun-see-AY-shuhn</span><span class="word__tip">Stress and vowel sounds</span></li>
+<li><strong>Presentation</strong><span class="word__ph">prez-un-TAY-shuhn</span><span class="word__tip">Stress placement</span></li>
+<li><strong>Analysis</strong><span class="word__ph">uh-NAL-uh-sis</span><span class="word__tip">Stress pattern</span></li>
+<li><strong>Evaluate</strong><span class="word__ph">ih-VAL-yoo-ayt</span><span class="word__tip">Vowel transitions</span></li>
+<li><strong>Statistics</strong><span class="word__ph">stuh-TIS-tiks</span><span class="word__tip">Consonant clusters and stress</span></li>
+<li><strong>Strategy</strong><span class="word__ph">STRAT-uh-jee</span><span class="word__tip">Initial consonant cluster</span></li>
+<li><strong>Strength</strong><span class="word__ph">STRENGKTH</span><span class="word__tip">Beginning and ending clusters</span></li>
+<li><strong>Months</strong><span class="word__ph">munths</span><span class="word__tip">Final consonant cluster</span></li>
+<li><strong>Asked</strong><span class="word__ph">ahskt</span><span class="word__tip">Final consonant cluster</span></li>
+<li><strong>World</strong><span class="word__ph">wurld</span><span class="word__tip">Vowel and final consonants</span></li>
+<li><strong>Work</strong><span class="word__ph">wurk</span><span class="word__tip">Distinguish the vowel from walk</span></li>
+<li><strong>Walk</strong><span class="word__ph">wawk</span><span class="word__tip">Silent l</span></li>
+<li><strong>Worth</strong><span class="word__ph">wurth</span><span class="word__tip">Vowel and th sound</span></li>
+<li><strong>Three</strong><span class="word__ph">three</span><span class="word__tip">Unvoiced th, tongue placement</span></li>
+<li><strong>Thought</strong><span class="word__ph">thawt</span><span class="word__tip">th and vowel</span></li>
+<li><strong>Though</strong><span class="word__ph">thoh</span><span class="word__tip">th and vowel</span></li>
+<li><strong>Clothes</strong><span class="word__ph">klohdhz</span><span class="word__tip">Consonant sequence and final sound</span></li>
+<li><strong>Measure</strong><span class="word__ph">MEZH-uh</span><span class="word__tip">The zh sound</span></li>
+<li><strong>Vision</strong><span class="word__ph">VIZH-uhn</span><span class="word__tip">The zh sound</span></li>
+<li><strong>Usually</strong><span class="word__ph">YOO-zhoo-uh-lee</span><span class="word__tip">Connected syllables</span></li>
+<li><strong>Issue</strong><span class="word__ph">ISH-oo</span><span class="word__tip">Initial vowel and sh sound</span></li>
+<li><strong>Genre</strong><span class="word__ph">ZHAHN-ruh</span><span class="word__tip">Initial sound</span></li>
+<li><strong>Receipt</strong><span class="word__ph">ri-SEET</span><span class="word__tip">Silent p</span></li>
+<li><strong>Debt</strong><span class="word__ph">det</span><span class="word__tip">Silent b</span></li>
+<li><strong>Subtle</strong><span class="word__ph">SUT-uhl</span><span class="word__tip">Silent b</span></li>
+<li><strong>Salmon</strong><span class="word__ph">SAM-uhn</span><span class="word__tip">Silent l</span></li>
+<li><strong>Archive</strong><span class="word__ph">AHR-kive</span><span class="word__tip">Stress and final sound</span></li>
+<li><strong>Mischievous</strong><span class="word__ph">MIS-chuh-vuhs</span><span class="word__tip">Three syllables, not four</span></li>
+<li><strong>Rural</strong><span class="word__ph">ROOR-uhl</span><span class="word__tip">Repeated r sounds</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">6.2</span><div><h3>Fluency &amp; voice: the 60-second answer</h3><p class="block__note">Speaking without “um”, “like”, “you know”, “so” and “and”, over three rounds.</p></div></div>
+          <div class="rounds">
+            <div class="round"><span class="round__n">Round 1</span><h4>Naturally</h4><p data-todo>Self-assessment to add</p></div>
+            <div class="round"><span class="round__n">Round 2</span><h4>Consciously eliminating fillers</h4><p data-todo>Self-assessment to add</p></div>
+            <div class="round"><span class="round__n">Round 3</span><h4>Improving pace, pauses &amp; emphasis</h4><p data-todo>Self-assessment to add</p></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">6.3</span><div><h3>Speaking with confidence: impromptu speaking</h3><p class="block__note">30 seconds to prepare, 90 seconds to respond to a random question.</p></div></div>
+          <div class="card card--on-dark">
+            <div class="todo"><span class="todo__tag">To add</span><p>Which question you got (for example “What makes a good leader?”) and a short note on what you said.</p></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 8. PRESENTATION ============ -->
+    <!-- ============ 7. PRESENTATION SKILLS ============ -->
     <section class="section" id="presentation">
       <div class="container">
         <div class="section__head">
           <span class="section__num">07</span>
           <div>
-            <h2>Presentation</h2>
-            <p class="section__sub"><strong>Green Tomorrow</strong>, a five-slide environmental awareness presentation. Use the arrows, your keyboard or swipe to move between slides.</p>
+            <p class="section__kicker">Section 7</p>
+            <h2>Presentation Skills</h2>
+            <p class="section__sub">Structuring a talk, and designing a clear five-slide professional presentation.</p>
           </div>
         </div>
 
-        <div class="deck" tabindex="0" aria-roledescription="carousel" aria-label="Green Tomorrow presentation">
-          <div class="deck__stage">
-            <div class="slide slide--image is-active" aria-label="Slide 1 of 5"><img src="ppt/slides/slide-1.png" alt="Green Tomorrow presentation, slide 1" /></div>
-            <div class="slide slide--image" aria-label="Slide 2 of 5"><img src="ppt/slides/slide-2.png" alt="Green Tomorrow presentation, slide 2" loading="lazy" /></div>
-            <div class="slide slide--image" aria-label="Slide 3 of 5"><img src="ppt/slides/slide-3.png" alt="Green Tomorrow presentation, slide 3" loading="lazy" /></div>
-            <div class="slide slide--image" aria-label="Slide 4 of 5"><img src="ppt/slides/slide-4.png" alt="Green Tomorrow presentation, slide 4" loading="lazy" /></div>
-            <div class="slide slide--image" aria-label="Slide 5 of 5"><img src="ppt/slides/slide-5.png" alt="Green Tomorrow presentation, slide 5" loading="lazy" /></div>
+        <div class="block">
+          <div class="block__head"><span class="block__code">7.1</span><div><h3>Two-minute structured presentation</h3><p class="block__note">5 minutes to prepare, 2 minutes to present.</p></div></div>
+          <div class="structure">
+            <span>Purpose</span><span>Central message</span><span>Opening</span><span>Three-point structure</span><span>Transitions</span><span>Conclusion</span><span>Call to action</span>
           </div>
-          <div class="deck__controls">
-            <button class="deck__btn" data-dir="-1" aria-label="Previous slide">&larr;</button>
-            <div class="deck__dots" role="tablist"></div>
-            <span class="deck__count">1 / 5</span>
-            <button class="deck__btn" data-dir="1" aria-label="Next slide">&rarr;</button>
-            <button class="deck__btn deck__full" aria-label="Full screen">&#x26F6;</button>
+          <div class="card">
+            <div class="todo"><span class="todo__tag">To add</span><p>Your topic and a short note on what you spoke about, following the structure above.</p></div>
           </div>
-          <div class="deck__download">
-            <a class="btn btn--ghost" href="ppt/Green-Tomorrow-Presentation.pptx" download>Download PPT (.pptx)</a>
+        </div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">7.2</span><div><h3>Visual communication: five-slide professional presentation</h3><p class="block__note">Redesigning a badly designed presentation. <strong>Green Tomorrow</strong>, an environmental awareness deck.</p></div></div>
+          <div class="deck" tabindex="0" aria-roledescription="carousel" aria-label="Green Tomorrow presentation">
+            <div class="deck__stage">
+              <div class="slide slide--image is-active" aria-label="Slide 1 of 5"><img src="ppt/slides/slide-1.png" alt="Green Tomorrow presentation, slide 1" /></div>
+              <div class="slide slide--image" aria-label="Slide 2 of 5"><img src="ppt/slides/slide-2.png" alt="Green Tomorrow presentation, slide 2" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 3 of 5"><img src="ppt/slides/slide-3.png" alt="Green Tomorrow presentation, slide 3" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 4 of 5"><img src="ppt/slides/slide-4.png" alt="Green Tomorrow presentation, slide 4" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 5 of 5"><img src="ppt/slides/slide-5.png" alt="Green Tomorrow presentation, slide 5" loading="lazy" /></div>
+            </div>
+            <div class="deck__controls">
+              <button class="deck__btn" data-dir="-1" aria-label="Previous slide">&larr;</button>
+              <div class="deck__dots" role="tablist"></div>
+              <span class="deck__count">1 / 5</span>
+              <button class="deck__btn" data-dir="1" aria-label="Next slide">&rarr;</button>
+              <button class="deck__btn deck__full" aria-label="Full screen">&#x26F6;</button>
+            </div>
+            <div class="deck__download">
+              <a class="btn btn--ghost" href="ppt/Green-Tomorrow-Presentation.pptx" download>Download PPT (.pptx)</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 9. ROLEPLAY ============ -->
-    <section class="section section--tint" id="roleplay">
+    <!-- ============ 8. STORYTELLING & PERSUASION ============ -->
+    <section class="section section--tint" id="storytelling">
       <div class="container">
         <div class="section__head">
           <span class="section__num">08</span>
           <div>
-            <h2>Roleplay</h2>
-            <p class="section__sub">A roleplay showing how I apply assertive and diplomatic communication in a real-world situation.</p>
+            <p class="section__kicker">Section 8</p>
+            <h2>Storytelling &amp; Persuasion</h2>
+            <p class="section__sub">Persuading a stakeholder, turning data into a story, and telling a personal story.</p>
           </div>
         </div>
-        <div class="video-feature video-feature--portrait">
-          <figure class="video video--portrait">
-            <!-- EDIT: add your file as videos/roleplay.mp4 -->
-            <video controls preload="metadata" src="videos/roleplay.mp4"></video>
-            <div class="video__empty">Video file: <code>videos/roleplay.mp4</code></div>
+
+        <div class="block">
+          <div class="block__head"><span class="block__code">8.1</span><div><h3>Persuasive pitch</h3><p class="block__note">A 60-second pitch and a 3-minute persuasive presentation to a specific stakeholder.</p></div></div>
+          <div class="stakeholders">
+            <div class="stake"><b>HR manager</b><span>Approve an employee wellness programme</span></div>
+            <div class="stake"><b>CFO</b><span>Approve a training budget</span></div>
+            <div class="stake"><b>Customer</b><span>Buy a product</span></div>
+            <div class="stake"><b>University</b><span>Adopt an AI platform</span></div>
+          </div>
+          <div class="card"><div class="todo"><span class="todo__tag">To add</span><p>Which stakeholder you chose, the product or service, and a note on how you persuaded them.</p></div></div>
+        </div>
+
+        <div class="two-col">
+          <div class="block">
+            <div class="block__head"><span class="block__code">8.2</span><div><h3>Storytelling for business</h3><p class="block__note">Turning “Our product increased customer satisfaction by 20%” into a customer story.</p></div></div>
+            <div class="card"><div class="todo"><span class="todo__tag">To add</span><p>Your short customer story.</p></div></div>
+          </div>
+          <div class="block">
+            <div class="block__head"><span class="block__code">8.3</span><div><h3>Three-minute story</h3><p class="block__note">Prompts: a failure that taught me something, the best decision I ever made, a problem I solved, a person who influenced me, a time I changed my mind.</p></div></div>
+            <div class="card"><div class="todo"><span class="todo__tag">To add</span><p>Which prompt you chose and a short note on your story.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. DIGITAL & AI ============ -->
+    <section class="section" id="digital-ai">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">09</span>
+          <div>
+            <p class="section__kicker">Section 9</p>
+            <h2>Digital &amp; AI Communication</h2>
+            <p class="section__sub">One message, “The meeting has been moved”, written for five platforms: first on my own, then with AI support.</p>
+          </div>
+        </div>
+        <div class="block">
+          <div class="block__head"><span class="block__code">9.1</span><div><h3>Communicating across digital platforms</h3></div></div>
+          <div class="channels">
+<div class="channel">
+              <h4><span class="channel__n">01</span>WhatsApp message to a friend</h4>
+              <div class="channel__versions">
+                <div class="channel__v"><span class="channel__label">Version 1 &middot; My own writing</span><p class="channel__text">hi ,the meeting has been rescheduled, I will inform you the revised timing</p></div>
+                <div class="channel__v channel__v--ai"><span class="channel__label">Version 2 &middot; With AI support</span><p class="channel__text">Hey! Just wanted to let you know that today's meeting has been rescheduled to tomorrow evening due to some technical issues. I'll let you know the confirmed timing. Thanks!</p></div>
+              </div>
+            </div>
+<div class="channel">
+              <h4><span class="channel__n">02</span>WhatsApp message to a colleague</h4>
+              <div class="channel__versions">
+                <div class="channel__v"><span class="channel__label">Version 1 &middot; My own writing</span><p class="channel__text">hi , I would like to inform you that the meeting scheduled for today is rescheduled for to tomorrow 2.00 pm ,</p></div>
+                <div class="channel__v channel__v--ai"><span class="channel__label">Version 2 &middot; With AI support</span><p class="channel__text">Hi, I would like to inform you that today's meeting has been rescheduled to tomorrow at 2:00 PM due to some technical issues. Thank you for your understanding.</p></div>
+              </div>
+            </div>
+<div class="channel">
+              <h4><span class="channel__n">03</span>Email to a senior manager</h4>
+              <div class="channel__versions">
+                <div class="channel__v"><span class="channel__label">Version 1 &middot; My own writing</span><p class="channel__text">I would like to inform you that the meeting scheduled for today about the quarterly performance of the company has been rescheduled for tomorrow evening due to some technical errors ,sorry for the delay</p></div>
+                <div class="channel__v channel__v--ai"><span class="channel__label">Version 2 &middot; With AI support</span><p class="channel__text">Dear Sir/Madam,
+
+I would like to inform you that the meeting scheduled for today regarding the company's quarterly performance has been rescheduled to tomorrow evening due to unforeseen technical issues.
+
+We sincerely apologize for the inconvenience caused and appreciate your understanding.
+
+Thank you for your consideration.
+
+Best regards,
+Sanjo Jose</p></div>
+              </div>
+            </div>
+<div class="channel">
+              <h4><span class="channel__n">04</span>Email to a client</h4>
+              <div class="channel__versions">
+                <div class="channel__v"><span class="channel__label">Version 1 &middot; My own writing</span><p class="channel__text">Dear Client , this is your relationship manager from xyz company, I would like to inform that the meeting scheduled for today has been rescheduled for tomorrow evening 3.00 pm , sorry for the delay and feel free to contact us for further details , thank you for the understanding .</p></div>
+                <div class="channel__v channel__v--ai"><span class="channel__label">Version 2 &middot; With AI support</span><p class="channel__text">Dear [Client's Name],
+
+I hope you are doing well.
+
+I would like to inform you that the meeting scheduled for today has been rescheduled to tomorrow at 3:00 PM due to unforeseen technical issues.
+
+We sincerely apologize for any inconvenience this may cause and appreciate your understanding and cooperation.
+
+Should you require any further clarification, please feel free to contact me.
+
+Thank you for your continued support.
+
+Best regards,
+Sanjo Jose
+Relationship Manager
+XYZ Company</p></div>
+              </div>
+            </div>
+<div class="channel">
+              <h4><span class="channel__n">05</span>LinkedIn / professional communication</h4>
+              <div class="channel__versions">
+                <div class="channel__v"><span class="channel__label">Version 1 &middot; My own writing</span><p class="channel__text">I would like to inform that the meeting scheduled for today has been rescheduled to tomorrow evening due to some technical errors. thank you for the understanding .</p></div>
+                <div class="channel__v channel__v--ai"><span class="channel__label">Version 2 &middot; With AI support</span><p class="channel__text">Hello,
+
+I would like to inform you that the meeting scheduled for today has been rescheduled to tomorrow evening due to unforeseen technical issues.
+
+We apologize for the inconvenience and appreciate your understanding. Further updates regarding the meeting will be communicated accordingly.
+
+Thank you.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="block">
+          <div class="block__head"><span class="block__code">9.2</span><div><h3>Reflection on responsible AI use</h3></div></div>
+          <div class="card"><div class="todo"><span class="todo__tag">To add</span><p>A few lines on what AI improved, what you changed back, and how you use AI responsibly.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. GROUP PROJECT ============ -->
+    <section class="section section--tint" id="group-project">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">10</span>
+          <div>
+            <p class="section__kicker">Section 10</p>
+            <h2>Group Project</h2>
+            <p class="section__sub">Professional Communication Challenge: a company launching a new product for Gen Z customers.</p>
+          </div>
+        </div>
+        <div class="block">
+          <div class="block__head"><span class="block__code">10.1</span><div><h3>VOLT: Never hit 1%</h3><p class="block__note">An integrated group creative project: a Gen Z launch campaign for a pocket-sized solar power bank, presented by five speakers.</p></div></div>
+          <div class="project-facts">
+            <div><span>Product</span><b>VOLT, a pocket-sized solar power bank</b></div>
+            <div><span>Audience</span><b>Gen Z, 18–24 year-olds</b></div>
+            <div><span>Key message</span><b>Power that keeps up with you, straight from the sun.</b></div>
+            <div><span>Campaign</span><b>Never Hit 1% &middot; Sun Stations &middot; #SunCharged</b></div>
+          </div>
+          <div class="card">
+            <h4 class="contrib__title">My contribution</h4>
+            <div class="todo"><span class="todo__tag">To add</span><p>Which speaker you were (1 to 5) and which slides you presented, plus what you did to prepare: research, writing, design or rehearsal.</p></div>
+          </div>
+        </div>
+        <div class="block">
+          <div class="block__head"><span class="block__code">10.2</span><div><h3>Group presentation</h3><p class="block__note">Seven slides. Use the arrows, your keyboard or swipe to move between slides.</p></div></div>
+          <div class="deck deck--volt" tabindex="0" aria-roledescription="carousel" aria-label="VOLT Gen Z launch presentation">
+            <div class="deck__stage">
+              <div class="slide slide--image is-active" aria-label="Slide 1 of 7"><img src="ppt/volt/slide-1.jpg" alt="VOLT presentation, slide 1: Title: VOLT, Never hit 1%" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 2 of 7"><img src="ppt/volt/slide-2.jpg" alt="VOLT presentation, slide 2: Audience profile" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 3 of 7"><img src="ppt/volt/slide-3.jpg" alt="VOLT presentation, slide 3: Meet the product" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 4 of 7"><img src="ppt/volt/slide-4.jpg" alt="VOLT presentation, slide 4: The launch brief" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 5 of 7"><img src="ppt/volt/slide-5.jpg" alt="VOLT presentation, slide 5: Campaign idea: Never Hit 1%" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 6 of 7"><img src="ppt/volt/slide-6.jpg" alt="VOLT presentation, slide 6: One story, every touchpoint" loading="lazy" /></div>
+              <div class="slide slide--image" aria-label="Slide 7 of 7"><img src="ppt/volt/slide-7.jpg" alt="VOLT presentation, slide 7: Call to action" loading="lazy" /></div>
+            </div>
+            <div class="deck__controls">
+              <button class="deck__btn" data-dir="-1" aria-label="Previous slide">&larr;</button>
+              <div class="deck__dots" role="tablist"></div>
+              <span class="deck__count">1 / 7</span>
+              <button class="deck__btn" data-dir="1" aria-label="Next slide">&rarr;</button>
+              <button class="deck__btn deck__full" aria-label="Full screen">&#x26F6;</button>
+            </div>
+            <div class="deck__download">
+              <a class="btn btn--ghost" href="ppt/VOLT-GenZ-Presentation.pptx" download>Download PPT (.pptx)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11. MY PROGRESS ============ -->
+    <section class="section section--dark" id="progress">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">11</span>
+          <div>
+            <p class="section__kicker">Section 11</p>
+            <h2>My Progress</h2>
+            <p class="section__sub">Before and after: my self-introduction at the start of the course and again at the end.</p>
+          </div>
+        </div>
+        <div class="ba-videos">
+          <figure class="video-card">
+            <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline poster="videos/intro.jpg" src="videos/intro.mp4"></video>
+              <div class="video__empty">Video to add<code>videos/intro.mp4</code></div>
+            </figure>
+            <figcaption><span>Before</span> First self-introduction <span class="date-chip">Recorded 24 Sep 2026</span></figcaption>
+          </figure>
+          <div class="ba-videos__arrow" aria-hidden="true">&rarr;</div>
+          <figure class="video-card">
+            <figure class="video video--portrait">
+              <video controls preload="metadata" playsinline src="videos/intro-after.mp4"></video>
+              <div class="video__empty">New self-introduction video to add<code>videos/intro-after.mp4</code></div>
+            </figure>
+            <figcaption><span>After</span> Self-introduction, end of course <span class="date-chip date-chip--todo">Recording date to add</span></figcaption>
           </figure>
         </div>
+        <div class="card card--on-dark changes">
+          <h4>What changed</h4>
+          <div class="todo"><span class="todo__tag">To add</span><p>What improved between the two introductions: pace, fillers, confidence, pronunciation, structure.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12. REFLECTION & ACTION PLAN ============ -->
+    <section class="section" id="reflection">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__num">12</span>
+          <div>
+            <p class="section__kicker">Section 12</p>
+            <h2>Reflection &amp; Action Plan</h2>
+            <p class="section__sub">The way forward: what I learned, the feedback I received, the gaps that remain and my next goals.</p>
+          </div>
+        </div>
+        <div class="reflect-grid">
+          <div class="card reflect"><span class="reflect__n">01</span><h4>Key learning</h4><div class="todo"><span class="todo__tag">To add</span><p>The most important things you learned in this course.</p></div></div>
+          <div class="card reflect"><span class="reflect__n">02</span><h4>Feedback received</h4><div class="todo"><span class="todo__tag">To add</span><p>Feedback from your faculty and peers.</p></div></div>
+          <div class="card reflect"><span class="reflect__n">03</span><h4>Remaining gaps</h4><div class="todo"><span class="todo__tag">To add</span><p>What you still want to improve.</p></div></div>
+          <div class="card reflect"><span class="reflect__n">04</span><h4>Development goals</h4>
+            <ul class="list list--plain">
+              <li>Neutral, clear accent with correct word stress</li>
+              <li>A wider active vocabulary used naturally</li>
+              <li>A natural pace of 130–150 words per minute</li>
+              <li>Pauses instead of filler words</li>
+            </ul>
+          </div>
+        </div>
+        <blockquote class="goal-quote"><span class="goal-quote__mark" aria-hidden="true">&ldquo;</span>
+          To speak fluently and confidently at a natural pace, with clear pronunciation,
+          a rich vocabulary and minimal filler words, so that I can present ideas,
+          lead discussions and handle interviews with ease.
+        </blockquote>
       </div>
     </section>
 
@@ -413,7 +814,8 @@
         <h2>Let’s connect</h2>
         <p>Thank you for viewing my communication portfolio.</p>
         <div class="contact__links">
-          <a class="btn btn--light" href="mailto:sanjojose147@gmail.com">sanjojose147@gmail.com</a>        </div>
+          <a class="btn btn--light" href="mailto:sanjojose147@gmail.com">sanjojose147@gmail.com</a>
+        </div>
         <div class="contact__social">
           <a href="https://www.linkedin.com/in/onlinesanjo" target="_blank" rel="noopener" aria-label="LinkedIn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.32-1.95 2.69V21h-4V9.5Z"/></svg>
@@ -431,7 +833,7 @@
 
   <footer class="footer">
     <div class="container">
-      <span>&copy; <span id="year"></span> Sanjo Jose &middot; Communication Portfolio</span>
+      <span>&copy; <span id="year"></span> Sanjo Jose &middot; Language &amp; Communication Lab Digital Portfolio</span>
       <a href="#home">Back to top &uarr;</a>
     </div>
   </footer>

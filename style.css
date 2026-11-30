@@ -457,6 +457,18 @@ code { font-size: .85em; background: rgba(255,255,255,.1); padding: 2px 6px; bor
   .compare__row span:first-child { grid-column: 1 / -1; font-weight: 600; }
 }
 
+/* Coming soon slots */
+.soon { display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; padding: 8px 14px; border-radius: 999px; background: var(--tint); border: 1px solid var(--line); color: var(--muted); font-size: .85rem; font-weight: 600; letter-spacing: .02em; }
+.soon__icon { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--accent); position: relative; flex: none; }
+.soon__icon::after { content: ""; position: absolute; left: 50%; top: 1px; width: 2px; height: 5px; margin-left: -1px; background: var(--accent); border-radius: 1px; box-shadow: 2px 3px 0 -0.5px var(--accent); }
+.card > .soon:first-child, .card > .soon { margin-top: 4px; }
+.section--dark .soon, .card--on-dark .soon { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.12); color: #b8c1d6; }
+.section--tint .soon { background: #fff; }
+[data-soon] { color: var(--muted) !important; font-style: italic; }
+.section--dark [data-soon] { color: #8f9ab4 !important; }
+.file-slot .soon { margin-top: 18px; }
+.video.is-missing .video__empty { font-weight: 600; letter-spacing: .02em; }
+
 /* Role play */
 .role-grid { display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: 24px; align-items: start; }
 .role-card { background: linear-gradient(145deg, var(--navy-2), var(--navy)); border-color: var(--navy); color: #c4cce0; }

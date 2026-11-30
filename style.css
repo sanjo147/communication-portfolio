@@ -323,7 +323,10 @@ code { font-size: .85em; background: rgba(255,255,255,.1); padding: 2px 6px; bor
 .score { display: flex; gap: 6px; }
 .score i { width: 22px; height: 8px; border-radius: 999px; background: #e9e6de; }
 .score[data-score="1"] i:nth-child(-n+1), .score[data-score="2"] i:nth-child(-n+2), .score[data-score="3"] i:nth-child(-n+3), .score[data-score="4"] i:nth-child(-n+4), .score[data-score="5"] i { background: var(--accent); }
-.score__num { width: 40px; text-align: right !important; font-weight: 600; color: var(--muted); }
+.score { gap: 4px; }
+.score i { width: 16px; }
+.score i.on { background: var(--accent); }
+.score__num { width: 52px; text-align: right !important; font-weight: 600; color: var(--muted); }
 
 /* Diagnostic */
 .diag-grid { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 300px) 1fr; gap: 24px; align-items: start; }
@@ -454,7 +457,21 @@ code { font-size: .85em; background: rgba(255,255,255,.1); padding: 2px 6px; bor
   .compare__row span:first-child { grid-column: 1 / -1; font-weight: 600; }
 }
 
+/* Role play */
+.role-grid { display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: 24px; align-items: start; }
+.role-card { background: linear-gradient(145deg, var(--navy-2), var(--navy)); border-color: var(--navy); color: #c4cce0; }
+.role-card__label { font-size: .72rem; text-transform: uppercase; letter-spacing: .14em; font-weight: 600; color: var(--accent-2); }
+.role-card__role { font-family: var(--serif); font-size: 1.7rem; font-weight: 600; color: #fff; margin: 6px 0 10px; line-height: 1.2; }
+.role-card__outcome { font-size: .9rem; color: #c4cce0; margin-bottom: 4px; }
+.role-card__outcome span { color: #5fd3a4; font-weight: 700; margin-right: 4px; }
+.role-card .ticks li { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12); color: #e6eaf3; }
+.reflect-list p { color: var(--muted); margin-top: 12px; line-height: 1.7; }
+.reflect-list p:first-child { margin-top: 0; }
+.reflect-list strong { color: var(--ink); }
+
 /* Reflection */
+.reflect-grid--three { grid-template-columns: repeat(3, 1fr); }
+.reflect .list li { font-size: .94rem; }
 .reflect-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 48px; }
 .reflect__n { font-family: var(--serif); font-size: 2rem; color: transparent; -webkit-text-stroke: 1px var(--accent); line-height: 1; }
 .reflect h4 { font-family: var(--serif); font-size: 1.3rem; margin: 8px 0 4px; }
@@ -483,7 +500,7 @@ code { font-size: .85em; background: rgba(255,255,255,.1); padding: 2px 6px; bor
   .project-facts { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 860px) {
-  .two-col, .three-col, .q-grid, .rounds, .roleplay-grid, .pron-grid, .reflect-grid { grid-template-columns: 1fr; }
+  .two-col, .three-col, .q-grid, .rounds, .roleplay-grid, .pron-grid, .reflect-grid, .reflect-grid--three, .role-grid { grid-template-columns: 1fr; }
   .pron-grid__video { position: static; max-width: 340px; width: 100%; justify-self: center; }
   .roleplay-grid > .video { max-width: 360px; width: 100%; justify-self: center; }
   .ba-videos { grid-template-columns: minmax(0, 360px); }
